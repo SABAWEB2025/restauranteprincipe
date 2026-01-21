@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>principe - Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="home.html" class="active">🏠home</a></li>
+                <li><a href="menu.html">🍽️ Menú</a></li>
+                <li><a href="location.html">📍 location</a></li>
+                <li><a href="about.html">ℹ️  about us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="menu">
+        <header class="page-header">
+            <h1 class="styled-title">🍽️ Our Menu 🍽️ </h1>
+        </header>
+        
+        <div class="menu-container">
+            <div class="menu-item">
+                <img src="imagen/alitas con tomate cebolla.jpg" alt="chicken soya">
+                <h3>chicken soya</h3>
+                <p>gallina, tomate y cebolla.</p>
+                <span> sin platano 13€ / con platano 15€</span>
+                <button class="order-btn" onclick="orderWhatsApp('chicken soya', 13)">
+                    <i class="fab fa-whatsapp"></i> Ordenar por WhatsApp
+                </button>
+                
+             
+            </div>
+            <div class="menu-item">
+                <img src="imagen/garry con egousi.jpg" alt="Egusi Soup">
+                <h3>Egusi Soup</h3>
+                <p>fufu , garry(opcionales) egousi.</p>
+                <span>10€</span>
+                <button class="order-btn" onclick="orderWhatsApp('egousi Soup', 10)">
+                    <i class="fab fa-whatsapp"></i> Ordenar por WhatsApp
+                </button>
+            </div>
+
+            <div class="menu-item">
+                <img src="imagen/jollof con ensalada.jpg" alt="jollof con ensalada">
+                <h3>jollof con ensalada</h3>
+                <p>jollof con ensalada y platano.</p>
+                <span>15€</span>
+                <button class="order-btn" onclick="orderWhatsApp('jollof con ensalada, 15)">
+                    <i class="fab fa-whatsapp"></i> Ordenar por WhatsApp
+                </button>
+            </div>
+
+            <div class="menu-item">
+                <img src="imagen/ocro-soup.jpg" alt="Egusi Soup">
+                <h3>ocro-soup</h3>
+                <p>fufu con salsa de ocro</p>
+                <span>10€</span>
+                <button class="order-btn" onclick="orderWhatsApp('egousi Soup', 10)">
+                    <i class="fab fa-whatsapp"></i> Ordenar por WhatsApp
+                </button>
+            </div>
+
+            <div class="menu-item">
+                <img src="imagen/pescado con ensalada.jpg" alt="pescado con ensalada">
+                <h3>pescado con ensalada</h3>
+                <p>pescado alabrasa con ensalada.</p>
+                <span>apartir de 18€ ,
+                    tenemos mas precios</span>
+                <button class="order-btn" onclick="orderWhatsApp('pescado con ensalada', 18)">
+                    <i class="fab fa-whatsapp"></i> Ordenar por WhatsApp
+                </button>
+            </div>
+            
+
+            <div class="menu-item">
+                <img src="imagen/pescado con platano.jpg" alt="pescado con platano">
+                <h3>pescado con platano</h3>
+                <p>Arroz sazonado con tomates y especias tradicionales.</p>
+                <span>15€</span>
+                <button class="order-btn" onclick="orderWhatsApp('pescado con platano', 15)">
+                    <i class="fab fa-whatsapp"></i> Ordenar por WhatsApp
+                </button>
+                
+             
+            </div>
+
+            <div class="menu-item">
+                <img src="imagen/jollo con carne.jpg" alt="jollof con carne">
+                <h3>jollof con carne</h3>
+                <p>Arroz jollof con carne bañado de tomate.</p>
+                <span>10€ y con platano 13</span>
+                <button class="order-btn" onclick="orderWhatsApp('jollof con carne', 10)">
+                    <i class="fab fa-whatsapp"></i> Ordenar por WhatsApp
+                </button>
+                
+             
+            </div>
+
+            <div class="menu-item">
+                <img src="imagen/plato 4.jpg" alt="Jollof Rice">
+                <h3>nkwobi</h3>
+                <p>carne de vaca con cebolla.</p>
+                <span>15€</span>
+                <button class="order-btn" onclick="orderWhatsApp('Jollof Rice', 15)">
+                    <i class="fab fa-whatsapp"></i> Ordenar por WhatsApp
+                </button>
+                
+             
+            </div>
+            <div class="menu-item">
+                <img src="imagen/plato1.jpg" alt="vegitable stew">
+                <h3>vegitable stew</h3>
+                <p>se come con arroz</p>
+                <span>10€</span>
+                <button class="order-btn" onclick="orderWhatsApp('vegitable stew', 10)">
+                    <i class="fab fa-whatsapp"></i> Ordenar por WhatsApp
+                </button>
+                
+             
+            </div>
+            <div class="menu-item">
+                <img src="imagen/plato2.jpg" alt="Jollof Rice">
+                <h3>cabeza de cabra (isiewu)</h3>
+                <p>.</p>
+                <span>25€</span>
+                <button class="order-btn" onclick="orderWhatsApp('Jollof Rice', 25)">
+                    <i class="fab fa-whatsapp"></i> Ordenar por WhatsApp
+                </button>
+                
+             
+            </div>
+           
+
+            <div class="menu-item">
+                <img src="imagen/alitas con paltano.jpg" alt="alitas con platano">
+                <h3>alitas con platano</h3>
+                <p>.</p>
+                <span>10€</span>
+                <button class="order-btn" onclick="orderWhatsApp('alitas con platano', 10)">
+                    <i class="fab fa-whatsapp"></i> Ordenar por WhatsApp
+                </button>
+                
+             
+            </div>
+
+            
+
+            
+           
+    </section>   
+    <p  class="home-paragraph">tenemos mas platos que no aparecen en el menu , preguntar al encargado</p>
+   
+    <header class="page-header">
+        <h1 class="styled-title">🍽️ buen provecho🍽️ enjoy🍽️</h1>
+    </header>
+    
+    
+   
+</body>
+<footer >
+    <div class="footer-bottom">
+        <p>&copy; 2025 principe  experience the diference ever. All rights reserved.</p>
+    </div>
+</footer>
+
+</html>
